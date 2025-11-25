@@ -1,0 +1,12 @@
+{
+    "firstName": "Alok",
+    "lastName": "Singh",
+    "email": "corporate.alok@gmail.com",
+    "skills": [
+        "flutter",
+        "dart",
+        "git",
+        "github",
+        "postman"
+    ]
+}

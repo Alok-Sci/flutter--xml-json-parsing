@@ -1,0 +1,13 @@
+<!-- A Person XML Element denoting a single person entity -->
+<Person>
+  <FirstName>Alok</FirstName>
+  <LastName>Singh</LastName>
+  <Email>corporate.alok@gmail.com</Email>
+  <Skills>
+    <Skill>flutter</Skill>
+    <Skill>dart</Skill>
+    <Skill>git</Skill>
+    <Skill>github</Skill>
+    <Skill>postman</Skill>
+  </Skills>
+</Person>
